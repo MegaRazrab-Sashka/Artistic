@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Загружено</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/done.css')}}">
+    </head>
+    <body style="background-color: rgb(255, 210, 216);">
+        {% block content %}
+        <h1>Ваш проект</h1>
+        <h2>{{name}}</h2>
+        <h1>Успешно загружен</h1>
+        <a href="http://127.0.0.1:5000/cabinet"><button class="btn1">В профиль</button></a>
+        {% endblock %}
+    </body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Регистрация в системе</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css')}}">
+    </head>
+    <body style=background-color:#ffd9e4>
+        {% block content %}
+    <h1>Авторизация</h1>
+    <img src="https://www.svgrepo.com/show/75581/paintbrush.svg" class="i1">
+    <img src="https://cdn2.iconfinder.com/data/icons/ios-7-icons/50/music-1024.png" class="i2">
+    <form action="" method="post">
+        {{ form.hidden_tag() }}
+        <p class="text1">
+            {{ form.email.label }}<br>
+            {{ form.email(class="form-control", type="email") }}<br>
+            {% for error in form.email.errors %}
+                <div class="alert alert-danger" role="alert">
+                    {{ error }}
+                </div>
+            {% endfor %}
+        </p>
+        <p class="text1">
+            {{ form.password.label }}<br>
+            {{ form.password(class="form-control", type="password") }}<br>
+            {% for error in form.password.errors %}
+                <div class="alert alert-danger" role="alert">
+                    {{ error }}
+                </div>
+            {% endfor %}
+        </p>
+        <p class="text1">{{ form.remember_me() }} {{ form.remember_me.label }}</p>
+        <p class="text1">{{ form.submit(type="submit", class="btn btn-primary") }}</p>
+        <div class="text1">{{ message }}</div>
+    </form>
+{% endblock %}
+    </body>
+</html>

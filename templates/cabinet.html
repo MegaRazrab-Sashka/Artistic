@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>{{name}}</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/cabinet.css')}}">
+    </head>
+    <body style=background-color:#ffd9e4>
+        <h1>Личный кабинет</h1>
+        <h2>Welcome, {{user.name}}!</h2>
+        <img src="https://pixelbox.ru/wp-content/uploads/2021/04/cats-ava-steam-91.jpg", class="i1">
+        <p class="p1">Вместе с  artistic с {{user.created_date}}</p>
+        <a href="http://127.0.0.1:5000/"><button class="btn1">На главную</button></a>
+        <a href="http://127.0.0.1:5000/newproject"><button class="btn2">Создать проект</button></a>
+        <a href="http://127.0.0.1:5000/myprojects"><button class="btn3">Мои проекты</button></a>
+    </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Создание нового проекта</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/newproj.css')}}">
+    </head>
+    <body style=background-color:#ffd9e4>
+        <img class="i1" src="https://static.vecteezy.com/system/resources/previews/000/084/578/original/band-stick-figure-icons-vector-pack.jpg">
+        {% block content %}
+        <h1>Новый проект</h1>
+        <form action="" method="post">
+            {{ form.hidden_tag() }}
+        <p class="text1">
+            {{ form.title.label }}<br>
+            {{ form.title(class="form-control", type="title") }}<br>
+            {% for error in form.title.errors %}
+                <div class="alert alert-danger" role="alert">
+                    {{ error }}
+                </div>
+            {% endfor %}
+        </p>
+        <p class="text1">
+            {{ form.theme.label }}<br>
+            {{ form.theme(class="form-control", type="theme") }}<br>
+            {% for error in form.theme.errors %}
+                <div class="alert alert-danger" role="alert">
+                    {{ error }}
+                </div>
+            {% endfor %}
+        </p>
+        <p class="text1">
+            {{ form.about.label }}<br>
+            {{ form.about(class="form-control", type="about") }}<br>
+            {% for error in form.about.errors %}
+                <div class="alert alert-danger" role="alert">
+                    {{ error }}
+                </div>
+            {% endfor %}
+        </p>
+        <p class="text1">{{ form.submit(type="submit", class="btn-primary") }}</p>
+        </form>
+        {% endblock %}
+    </body>
+</html>

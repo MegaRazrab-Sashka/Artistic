@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css?family=Alice:400|Alata:400|Oswald:400,700");
+
+.frame-1{
+    align-items: flex-end;
+    background-color: #ffecec;
+    border: 1px none;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    height: 1080px;
+    padding: 40px 0;
+}
+
+.hidden,
+.hidden * {
+    pointer-events: none;
+    visibility: hidden;
+}
+
+.flex-row{
+    align-items: flex-start;
+    align-self: center;
+    display: flex;
+    height: 206px;
+}
+
+.text-1{
+    align-self: flex-end;
+    font-weight: 400;
+    margin-bottom: 17px;
+    min-width: 520px;
+}
+
+.frame-1 .text-3{
+    color: rgba(0, 0, 0, 1);
+    font-family: var(--font-family-oswald);
+    font-size: 64px;
+    letter-spacing: 0;
+    line-height: normal;
+    min-height: 90px;
+}
+
+.title{
+    align-self: flex-end;
+    color: rgba(0, 0, 0, 1);
+    font-family: var(--font-family-alata);
+    font-size: 110px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: normal;
+    min-height: 177px;
+    min-width: 408px;
+}
+
+.text-2{
+    cursor: pointer;
+    font-weight: 700;
+    margin-top: 10px;
+    min-width: 153px;
+}
+
+.img_132207-1{
+    position: absolute;
+    cursor: pointer;
+    height: 100px;
+    width: 100px;
+    margin-left: 1310px;
+    margin-top: 20px;
+    object-fit: cover;
+}
+
+.flex-row-1{
+    align-items: self-start;
+    display: flex;
+    gap: 100px;
+    height: 543px;
+}
+
+.overlap-group-container{
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    min-height: 543px;
+    width: 500px;
+}
+
+.frame-1 .overlap{
+    align-items: flex-start;
+    background-color: red;
+    border-radius: 25px;
+    display: flex;
+    height: 75px;
+    min-width: 300px;
+}
+
+.overlap-group{
+    justify-content: flex-end;
+    margin-top: 76px;
+    padding: 10px 30px;
+}
+
+.text{
+    letter-spacing: 0;
+    line-height: normal;
+    min-height: 71px;
+}
+
+.overlap-group1{
+    justify-content: flex-end;
+    padding: 10px 30px;
+}
+
+.overlap-group2{
+    margin-top: 92px;
+    padding: 10px 30px;
+}
+
+.artistic{
+    color: var(--black);
+    font-family: var(--font-family-oswald);
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: normal;
+    margin-top: 20px;
+    min-height: 401px;
+    width: 800px;
+}
+
+.text-11{
+    color: white;
+    line-height: normal;
+    font-size: 40px;
+    font-family: var(--font-family-oswald);
+}
+
+.reg{
+    position: absolute;
+    margin-left: 1000px;
+    margin-top: 10px;
+    width: 300px;
+    height: 130px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 45px;
+    border-radius: 30px;
+    border-color: crimson;
+}
+
+.b11{
+    position: absolute;
+    color:#ffecec;
+    background-color: crimson;
+    border-radius: 25px;
+    border-color: #ffecec;
+    margin-top: 250px;
+    margin-left: 50px;
+    width: 250px;
+    height: 100px;
+    font-size: 36px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.b12{
+    position: absolute;
+    color:#ffecec;
+    background-color: crimson;
+    border-radius: 25px;
+    border-color: #ffecec;
+    margin-top: 400px;
+    margin-left: 50px;
+    width: 250px;
+    height: 100px;
+    font-size: 36px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

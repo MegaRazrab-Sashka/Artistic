@@ -1,0 +1,17 @@
+.d1{
+    border: 10px;
+}
+
+.btn1{
+    width: 200px;
+    height: 80px;
+    background-color: rgb(60, 0, 44);
+    color: aliceblue;
+    border-color: aliceblue;
+    border-radius: 20px;
+    border-width: 3px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-left: 800px;
+    margin-top: 50px;
+    position: absolute;
+}

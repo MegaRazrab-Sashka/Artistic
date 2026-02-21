@@ -1,0 +1,50 @@
+.zag{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-left: 200px;
+}
+
+.text1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18;
+    margin-left: 200px;
+    margin-top: 0;
+}
+
+.text2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24;
+    margin-top: 30px;
+    margin-left: 220px;
+}
+
+.btn1{
+    background-color: indigo;
+    color: aliceblue;
+    border-radius: 10px;
+    border-color: white;
+    margin-left: 225px;
+    font-size: 36;
+    width: 100px;
+    height: 50px;
+}
+
+.i1{
+    position: absolute;
+    border-radius: 50px;
+    margin-left: 600px;
+    margin-top: 0;
+    width: 400px;
+    height: 400px;
+}
+
+.btnr{
+    margin-left: 200px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: crimson;
+    color: azure;
+    width: 173px;
+    height: 80px;
+    border-radius: 20px;
+    border-color: beige;
+    font-size: 18px;
+}

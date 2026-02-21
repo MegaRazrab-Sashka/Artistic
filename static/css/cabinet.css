@@ -1,0 +1,76 @@
+h1{
+    position: absolute;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 64px;
+    margin-left: 500px;
+    margin-top: 0px;
+}
+
+h2{
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 48px;
+    margin-left: 520px;
+    margin-top: 80px;
+    color: rgb(42, 0, 71);
+}
+
+.i1{
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    margin-left: 300px;
+    margin-top: 0px;
+    border-radius: 25px;
+    border-color: rgb(40, 40, 40);
+    border-style: inset;
+}
+
+.p1{
+    position:absolute;
+    font-size: 12px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 510px;
+    margin-top: 150px;
+}
+
+.btn1{
+    position: absolute;
+    margin-left: 1200px;
+    border-radius: 20px;
+    background-color:rgb(50, 0, 86);
+    border-color: aliceblue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    color: aliceblue;
+    width: 150px;
+    height: 70px;
+}
+
+.btn2{
+    position: absolute;
+    margin-left: 600px;
+    margin-top: 250px;
+    border-radius: 20px;
+    background-color:rgb(189, 0, 60);
+    border-color: aliceblue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 24px;
+    color: aliceblue;
+    width: 200px;
+    height: 80px;
+}
+
+.btn3{
+    position: absolute;
+    margin-left: 600px;
+    margin-top: 350px;
+    border-radius: 20px;
+    background-color:rgb(10, 0, 144);
+    border-color: aliceblue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 24px;
+    color: aliceblue;
+    width: 200px;
+    height: 80px;
+}

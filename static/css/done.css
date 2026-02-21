@@ -1,0 +1,20 @@
+h1{
+    color: indigo;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+h2{
+    color: rgb(91, 11, 11);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.btn1{
+    width: 200px;
+    height: 80px;
+    background-color: purple;
+    color: aliceblue;
+    border-color: aliceblue;
+    border-radius: 20px;
+    border-width: 3px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}

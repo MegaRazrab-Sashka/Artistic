@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Мои проекты</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/done.css')}}">
+    </head>
+    <body style="background-color: rgb(255, 210, 216);">
+        <a href="http://127.0.0.1:5000/cabinet"><button class="btn1">В кабинет</button></a>
+        {% block content %}
+        {% for field in pro %}
+        <div class="d1">
+            <h1>{{ field[0] }}</h1>
+            <h2>{{  field[1] }}</h2>
+            <p> {{  field[2] }}</p>
+            {% for error in pro.errors %}
+                <div class="error">{{ error }}</div>
+            {% endfor %}
+        </div>
+    {% endfor %}
+        {% endblock %}
+    </body>
+</html>

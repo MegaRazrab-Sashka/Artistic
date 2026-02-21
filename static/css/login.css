@@ -1,0 +1,27 @@
+h1{
+    font-size: 36px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-left: 310px;
+}
+
+.text1{
+    font-size: 18px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 330px;
+}
+
+.i1{
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 30px;
+}
+
+.i2{
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 30px;
+    margin-left: 600px;
+    margin-top: 50px;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Регистрация в системе</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/register.css')}}">
+    </head>
+    <body style=background-color:#ffd9e4>
+        <div class="frame">
+        {% block content %}
+<h1 class="zag">Регистрация</h1>
+<img class="i1" src="https://pro-dachnikov.com/uploads/posts/2023-01/1673369379_pro-dachnikov-com-p-raskraska-dver-foto-74.png">
+<form action="" method="post">
+    {{ form.hidden_tag() }}
+    <p class="text1">
+        {{ form.email.label }}<br>
+        {{ form.email(class="form-control", type="email") }}<br>
+        {% for error in form.email.errors %}
+            <p class="alert alert-danger" role="alert">
+                {{ error }}
+            </p>
+        {% endfor %}
+    </p>
+    <p class="text1">
+        {{ form.password.label }}<br>
+        {{ form.password(class="form-control", type="password") }}<br>
+        {% for error in form.password.errors %}
+            <p class="alert alert-danger" role="alert">
+                {{ error }}
+            </p>
+        {% endfor %}
+    </p>
+    <p class="text1">
+        {{ form.password_again.label }}<br>
+        {{ form.password_again(class="form-control", type="password") }}<br>
+        {% for error in form.password_again.errors %}
+            <p class="alert alert-danger" role="alert">
+                {{ error }}
+            </p>
+        {% endfor %}
+    </p>
+    <p class="text1">
+        {{ form.name.label }}<br>
+        {{ form.name(class="form-control") }}<br>
+        {% for error in form.name.errors %}
+            <p class="alert alert-danger" role="alert">
+                {{ error }}
+            </p>
+        {% endfor %}
+    </p>
+    <p class="text1">
+        {{ form.about.label }}<br>
+        {{ form.about(class="form-control") }}<br>
+        {% for error in form.about.errors %}
+            <p class="alert alert-danger" role="alert">
+                {{ error }}
+            </p>
+        {% endfor %}
+    </p>
+    <p>{{ form.submit(type="submit", class="btnr") }}</p>
+    {{message}}
+    <p class="text2">
+        Уже есть аккаунт?
+    </p>
+    <form>
+    </form>
+</form>
+<a href="http://127.0.0.1:5000/login"><button class="btn1">
+    ВОЙТИ
+</button></a>
+{% endblock %}
+</div>
+    </body>
+</html>
